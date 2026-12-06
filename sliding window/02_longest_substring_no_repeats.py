@@ -16,5 +16,4 @@ def length_of_longest_substring(s: str) -> int:
     return max_len
 
 
-if __name__ == "__main__":
-    print(length_of_longest_substring("abcabcbb"))  # Expected: 3
+print(length_of_longest_substring("abcabcbb"))  # Expected: 3

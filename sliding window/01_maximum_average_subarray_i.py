@@ -14,5 +14,4 @@ def find_max_average(nums: list[int], k: int) -> float:
     return max_sum / k
 
 
-if __name__ == "__main__":
-    print(find_max_average([1, 12, -5, -6, 50, 3], 4))  # Expected: 12.75
+print(find_max_average([1, 12, -5, -6, 50, 3], 4))  # Expected: 12.75
